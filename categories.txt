@@ -1,0 +1,50 @@
+plumber
+electrician
+HVAC contractor
+landscaper
+lawn care service
+auto repair shop
+mechanic
+tire shop
+hair salon
+barber shop
+nail salon
+restaurant
+bakery
+food truck
+locksmith
+handyman
+pest control
+painter
+general contractor
+roofer
+towing service
+dog grooming
+pet sitter
+photographer
+dj service
+caterer
+tailor
+shoe repair
+house cleaner
+dry cleaner
+moving company
+pool service
+fence installer
+tree service
+welder
+upholstery shop
+auto detailing
+boutique
+florist
+butcher shop
+seamstress
+yoga studio
+martial arts studio
+personal trainer
+massage therapist
+notary public
+window cleaner
+pressure washing
+appliance repair
+mobile mechanic
