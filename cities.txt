@@ -1,0 +1,60 @@
+Houston
+San Antonio
+Dallas
+Austin
+Fort Worth
+El Paso
+Arlington
+Corpus Christi
+Plano
+Lubbock
+Laredo
+Garland
+Irving
+Amarillo
+Grand Prairie
+Brownsville
+McKinney
+Frisco
+Pasadena
+Mesquite
+McAllen
+Killeen
+Carrollton
+Midland
+Waco
+Denton
+Abilene
+Beaumont
+Round Rock
+Odessa
+Wichita Falls
+Richardson
+Tyler
+Lewisville
+College Station
+Pearland
+San Angelo
+Allen
+League City
+Sugar Land
+Longview
+Bryan
+Pharr
+Baytown
+Missouri City
+Temple
+Flower Mound
+New Braunfels
+North Richland Hills
+Mansfield
+Cedar Park
+Rowlett
+Port Arthur
+Euless
+Georgetown
+Pflugerville
+DeSoto
+San Marcos
+Grapevine
+Bedford
